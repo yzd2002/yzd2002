@@ -38,7 +38,7 @@ Study progress-aware learning for long-horizon robot manipulation. Co-first auth
 ## Complete research record
 
 <details>
-<summary><b>Browse all 24 entries, with author order and confirmed roles</b> · updated 8 December 2026</summary>
+<summary><b>Browse all 24 entries, with author order and confirmed roles</b> · updated 22 December 2026</summary>
 
 ### Accepted work
 
@@ -59,8 +59,8 @@ Study progress-aware learning for long-horizon robot manipulation. Co-first auth
 
 ### Published conference papers
 
-- **[SEAL-PR: Scientific Evidence-Audited and Locally Isolated Peer Review under Untrusted Manuscripts](https://yzd2002.github.io/publications.html#2026.aacl-short.30)**  
-  **Zida Yang**, Guquan You, Weiqing Zeng, Yu Zheng. *IJCNLP–AACL 2026 · Short Papers*. Co-first author · Project lead. Equal contribution: Zida Yang, Guquan You. Corresponding author(s): Yu Zheng.
+- **[SEAL-PR: Scientific Evidence-Audited and Locally Isolated Peer Review under Untrusted Manuscripts](https://yzd2002.github.io/publications.html#2026.aacl-long.289)**  
+  **Zida Yang**, Guquan You, Weiqing Zeng, Yu Zheng. *IJCNLP–AACL 2026 · Long Papers · 6385–6404*. Co-first author · Project lead. Equal contribution: Zida Yang, Guquan You. Corresponding author(s): Yu Zheng.
 
 - **[Prompt Rewrites Are Semantic Actions: Testing Whether Language Models Obey Typed Operator Laws](https://yzd2002.github.io/publications.html#2026.findings-aacl.136)**  
   **Zida Yang**, Weiqing Zeng, Guquan You, Yu Zheng. *Findings of ACL: IJCNLP–AACL 2026*. First author · Project lead. Corresponding author(s): Yu Zheng.
